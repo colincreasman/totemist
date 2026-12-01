@@ -30,3 +30,18 @@ on both halves. To go back, reset the halves and flash the standalone left firmw
   a key press, and it has no keys.
 - The `pandakb_dongle` shield holds the OLED wiring, copied from PandaKB's own dongle firmware;
   `totem_dongle` is the board-agnostic dongle itself.
+
+## Typing behavior
+
+![Current keymap and combos](docs/keymap.png)
+
+Symbol combos use a 21ms window, work on every layer and ignore held Shift.
+`V+B`/`N+M` give `[`/`]`, `F+G`/`H+J` give `{`/`}`, and `R+T`/`Y+U` give `(`/`)`.
+`Z+X`/`A+S` give grave/tilde, `M+,`/`J+K` give single/double quote,
+`C+V`/`.+/` give `-`/`=`, `D+F`/`L+\` give `_`/`+`, and `E+R`/`U+I` give `:`/`;`.
+Home-row combos tap their symbol on release; hold for 160ms or press another key
+while the pair is down for its modifiers instead (`D+F` gives Alt+GUI).
+Ctrl/Alt home-row keys have no prior-idle or quick-tap lockout.
+Tap Enter+Backspace for Caps Word; hold both far outer thumbs for maintenance. Caps Word
+capitalizes letters through punctuation, navigation and editing, ending only on
+Space, Enter (including keypad Enter), Tab, or an explicit toggle off.
