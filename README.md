@@ -36,11 +36,11 @@ on both halves. To go back, reset the halves and flash the standalone left firmw
 ![Current keymap and combos](docs/keymap.png)
 
 Symbol combos use a 21ms window, work on every layer and ignore held Shift.
-`V+B`/`N+M` give `[`/`]`, `F+G`/`H+J` give `{`/`}`, and `R+T`/`Y+U` give `(`/`)`.
-`C+V`/`D+F` give grave/tilde, `M+,`/`J+K` give single/double quote,
-`Z+X`/`.+/` give `-`/`=`, `A+S`/`L+\` give `_`/`+`, and `E+R`/`U+I` give `:`/`;`.
+Brackets sit on the right half: `N+M`/`M+,` give `[`/`]`, `H+J`/`J+K` give
+`(`/`)`, and `Y+U`/`U+I` give `{`/`}`. `D+F`/`,+.` give `-`/`'` and
+`C+V`/`K+L` give `_`/`"`. On the left, `E+R`/`R+T` give `:`/`;`, `S+D`/`X+C` give `+`/`=`, `V+B` gives `` ` `` and `F+G` gives `~`.
 Home-row combos tap their symbol on release; hold for 160ms or press another key
-while the pair is down for its modifiers instead (`D+F` gives Alt+GUI).
+while the pair is down for its modifiers instead (`D+F` and `J+K` give Alt+GUI).
 Ctrl/Alt home-row keys have no prior-idle or quick-tap lockout.
 Tap Enter+Backspace for Caps Word; hold both far outer thumbs for maintenance. Caps Word
 capitalizes letters through punctuation, navigation and editing, ending only on
