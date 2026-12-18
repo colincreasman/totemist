@@ -25,7 +25,7 @@ for keymap in (repo / "config/totem.keymap",):
     layer_one = source.split("layer_one {", 1)[1].split("layer_two {", 1)[0]
     if "&ht LGUI SQT" not in base or "&ht LGUI GRAVE" in layer_one:
         sys.exit(f"Thumb symbol bindings missing from {keymap}")
-    if "key-positions = <30 35>" not in source or "layers = <L0 L1 L2>" not in source:
+    if "key-positions = <30 35>" not in source or "layers = <L0 L1>" not in source:
         sys.exit(f"Maintenance combo missing from {keymap}")
 
 zmk = os.environ.get("ZMK_SRC_DIR")
