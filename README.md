@@ -46,5 +46,6 @@ Tap Enter+Backspace for Caps Word; hold both far outer thumbs for maintenance. C
 capitalizes letters through punctuation, navigation and editing, ending only on
 Space, Enter (including keypad Enter), Tab, or an explicit toggle off.
 
-L1 changes only the left numpad and right arrow T; all other keys, including thumbs,
-pass through to L0 while either Enter/L1 or Space/L1 is held.
+L1 has a number row (`1`–`0`) on Q–P, vim arrows on H/J/K/L and the shifted
+symbols `!@#$%^&*()` on Z–/. Every other L1 key, including the home-row
+modifiers on A/S/D/F, falls through to L0.
